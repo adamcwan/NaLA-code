@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Caches and outputs
+.cache/
+outputs/
+logs/
+*.log
+nohup.out
+
+# Checkpoints / encoder weights (download separately)
+*.pth
+*.pt
+
+# Data (user-provided; repo-root only — do not ignore src/nala/data/)
+/data/
+
+# Inference / training artifacts
+eval/
+*.glb
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+temp/
+**/hf_token.txt
+**/*api_key*
